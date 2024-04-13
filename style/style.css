@@ -13,3 +13,11 @@
     border: 2px solid rebeccapurple;
 
 }
+.searchbar{
+    width:300px;
+    border-radius:10px;
+}
+.btn{
+    border-radius:10px;
+    width:100px;
+}
