@@ -21,3 +21,15 @@
     border-radius:10px;
     width:100px;
 }
+.manu li{
+    display: inline;
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 5px;  
+}
+.manu ul{
+ margin-left: 50px;
+}
+.manu{
+    background-color: blueviolet;
+}
