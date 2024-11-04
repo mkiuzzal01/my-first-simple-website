@@ -80,3 +80,15 @@ body {
     font-weight: 600;
     margin: 4px 0 10px;
 }
+
+.siteFooter {
+    background-color: blueviolet;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.footerLink {
+    color: aquamarine;
+    font-weight: 600;
+}
