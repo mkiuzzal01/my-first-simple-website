@@ -92,3 +92,13 @@ body {
     color: aquamarine;
     font-weight: 600;
 }
+
+.manu {
+    padding: 12px 20px;
+}
+.manu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
