@@ -102,3 +102,12 @@ body {
     gap: 12px;
     list-style: none;
 }
+
+.manu li {
+    display: inline-block;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.manu li:hover {
+    background-color: #5eead4;
+    transform: translateY(-1px);
+}
