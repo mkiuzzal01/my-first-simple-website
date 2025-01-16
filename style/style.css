@@ -132,3 +132,13 @@ body {
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
 }
+
+@media screen and (max-width: 900px) {
+    .manu ul {
+        margin-left: 0;
+        justify-content: center;
+    }
+    .blogText {
+        margin: 16px;
+    }
+}
