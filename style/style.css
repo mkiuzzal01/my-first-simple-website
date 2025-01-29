@@ -154,3 +154,12 @@ body {
         width: 100%;
     }
 }
+
+@media screen and (max-width: 600px) {
+    .textHeading h1 {
+        font-size: 1.5rem;
+    }
+    .blogText {
+        padding: 16px;
+    }
+}
