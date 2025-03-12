@@ -168,3 +168,13 @@ body {
     color: #111827;
     font-weight: 600;
 }
+
+.readMoreLink {
+    display: inline-block;
+    margin-top: 10px;
+    color: blueviolet;
+    font-weight: 700;
+}
+.readMoreLink:hover {
+    text-decoration: underline;
+}
