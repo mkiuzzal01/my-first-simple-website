@@ -178,3 +178,9 @@ body {
 .readMoreLink:hover {
     text-decoration: underline;
 }
+
+.footerNote {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    margin: 4px 0;
+}
