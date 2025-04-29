@@ -10,3 +10,6 @@ A lightweight responsive static blog template built with semantic HTML5 and CSS3
 ## Responsive Breakpoints
 - Tablet: `max-width: 900px`
 - Mobile: `max-width: 600px`
+
+## Run Locally
+Open `index.html` directly in any web browser.
